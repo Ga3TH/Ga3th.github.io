@@ -1,53 +1,65 @@
 {
-  "updated_at": "2026-11-27T16:41:15.161413+00:00",
+  "updated_at": "2026-11-30T19:14:28.890417+00:00",
   "items": [
     {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "source": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published_at": "2026-11-30T08:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "url": "https://arxiv.org/abs/2611.35160",
+      "published_at": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "published_at": "2026-11-27T05:00:00+00:00"
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "published_at": "2026-11-30T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "published_at": "2026-11-30T05:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published_at": "2026-11-30T00:00:00+00:00"
     },
     {
       "source": "Google DeepMind",
@@ -69,12 +81,6 @@
     },
     {
       "source": "OpenAI",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "published_at": "2026-11-24T00:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "published_at": "2026-11-24T00:00:00+00:00"
@@ -83,6 +89,12 @@
       "source": "OpenAI",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "published_at": "2026-11-24T00:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "published_at": "2026-11-24T00:00:00+00:00"
     },
     {
@@ -96,18 +108,6 @@
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "published_at": "2026-11-23T16:59:40+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published_at": "2026-11-23T08:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published_at": "2026-11-23T08:00:00+00:00"
     },
     {
       "source": "Google DeepMind",
