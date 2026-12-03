@@ -1,22 +1,31 @@
 {
   "window_days": 14,
-  "total_commits": 95,
+  "total_commits": 98,
   "limited": false,
   "projects": [
     {
       "name": "Ga3TH/StackR",
       "url": "https://github.com/Ga3TH/StackR",
       "description": "",
-      "commits": 88,
-      "latest_commit_at": "2026-11-27T13:39:29Z",
-      "latest_commit_url": "https://github.com/Ga3TH/StackR/commit/62628759fbf5d301ddae31814b5a9b2f08f18857",
+      "commits": 90,
+      "latest_commit_at": "2026-12-02T15:21:46Z",
+      "latest_commit_url": "https://github.com/Ga3TH/StackR/commit/ccb24800aa72011fbe210d6bc7ef3839e5acc40e",
+      "limited": false
+    },
+    {
+      "name": "Ga3TH/Ga3TH",
+      "url": "https://github.com/Ga3TH/Ga3TH",
+      "description": "",
+      "commits": 3,
+      "latest_commit_at": "2026-12-02T07:31:25Z",
+      "latest_commit_url": "https://github.com/Ga3TH/Ga3TH/commit/a71c9f496e71828bde40a7ae907a0eed7ddb923f",
       "limited": false
     },
     {
       "name": "Ga3TH/projet-finder",
       "url": "https://github.com/Ga3TH/projet-finder",
       "description": "",
-      "commits": 3,
+      "commits": 2,
       "latest_commit_at": "2026-11-30T10:48:44Z",
       "latest_commit_url": "https://github.com/Ga3TH/projet-finder/commit/4fb5330f19ed43afbacd525c8b18953c5914b0be",
       "limited": false
@@ -34,7 +43,7 @@
       "name": "Ga3TH/projet-logwatch",
       "url": "https://github.com/Ga3TH/projet-logwatch",
       "description": "",
-      "commits": 2,
+      "commits": 1,
       "latest_commit_at": "2026-11-25T13:26:04Z",
       "latest_commit_url": "https://github.com/Ga3TH/projet-logwatch/commit/81ffb01ef85edde764f5b758beb1995bea9f2ac6",
       "limited": false
