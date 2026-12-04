@@ -1,6 +1,6 @@
 {
   "window_days": 14,
-  "total_commits": 98,
+  "total_commits": 99,
   "limited": false,
   "projects": [
     {
@@ -13,21 +13,21 @@
       "limited": false
     },
     {
+      "name": "Ga3TH/projet-finder",
+      "url": "https://github.com/Ga3TH/projet-finder",
+      "description": "",
+      "commits": 3,
+      "latest_commit_at": "2026-12-04T09:24:30Z",
+      "latest_commit_url": "https://github.com/Ga3TH/projet-finder/commit/0a7cd0dfb1d8392de8190a37519b400ffb39ebc7",
+      "limited": false
+    },
+    {
       "name": "Ga3TH/Ga3TH",
       "url": "https://github.com/Ga3TH/Ga3TH",
       "description": "",
       "commits": 3,
       "latest_commit_at": "2026-12-02T07:31:25Z",
       "latest_commit_url": "https://github.com/Ga3TH/Ga3TH/commit/a71c9f496e71828bde40a7ae907a0eed7ddb923f",
-      "limited": false
-    },
-    {
-      "name": "Ga3TH/projet-finder",
-      "url": "https://github.com/Ga3TH/projet-finder",
-      "description": "",
-      "commits": 2,
-      "latest_commit_at": "2026-11-30T10:48:44Z",
-      "latest_commit_url": "https://github.com/Ga3TH/projet-finder/commit/4fb5330f19ed43afbacd525c8b18953c5914b0be",
       "limited": false
     },
     {
