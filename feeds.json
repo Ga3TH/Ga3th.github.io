@@ -1,53 +1,65 @@
 {
-  "updated_at": "2026-12-07T19:34:30.292017+00:00",
+  "updated_at": "2026-12-08T18:28:13.471513+00:00",
   "items": [
     {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "source": "Google DeepMind",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published_at": "2026-12-08T14:20:38+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "url": "https://arxiv.org/abs/2612.06379",
-      "published_at": "2026-12-07T05:00:00+00:00"
+      "title": "A Common Decomposition of Errors in User Simulation",
+      "url": "https://arxiv.org/abs/2612.08240",
+      "published_at": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "url": "https://arxiv.org/abs/2612.08245",
+      "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
       "source": "OpenAI",
@@ -92,12 +104,6 @@
       "published_at": "2026-12-02T20:00:00+00:00"
     },
     {
-      "source": "OpenAI",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published_at": "2026-12-02T20:00:00+00:00"
-    },
-    {
       "source": "Google DeepMind",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -138,12 +144,6 @@
       "title": "Genie 4 is now available",
       "url": "https://deepmind.google/blog/genie-4-is-now-available/",
       "published_at": "2026-11-18T18:13:42+00:00"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "published_at": "2026-11-12T18:00:50+00:00"
     },
     {
       "source": "Anthropic · Google Actualités",
