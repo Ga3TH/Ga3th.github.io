@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-08T18:28:13.471513+00:00",
+  "updated_at": "2026-12-09T21:00:10.283799+00:00",
   "items": [
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_at": "2026-12-09T18:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_at": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "arXiv · Intelligence artificielle",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00+00:00"
+    },
     {
       "source": "Google DeepMind",
       "title": "Nano Banana 3 brings precise creative control to your images",
@@ -9,56 +75,14 @@
     },
     {
       "source": "OpenAI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
       "title": "Millennium expands access to OpenAI models and expertise",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "url": "https://arxiv.org/abs/2612.08011",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "url": "https://arxiv.org/abs/2612.08012",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "url": "https://arxiv.org/abs/2612.08013",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "url": "https://arxiv.org/abs/2612.08207",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-      "url": "https://arxiv.org/abs/2612.08225",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
-      "url": "https://arxiv.org/abs/2612.08227",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "A Common Decomposition of Errors in User Simulation",
-      "url": "https://arxiv.org/abs/2612.08240",
-      "published_at": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "source": "arXiv · Intelligence artificielle",
-      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-      "url": "https://arxiv.org/abs/2612.08245",
       "published_at": "2026-12-08T05:00:00+00:00"
     },
     {
@@ -78,30 +102,6 @@
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "published_at": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published_at": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published_at": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published_at": "2026-12-02T20:00:00+00:00"
     },
     {
       "source": "Google DeepMind",
