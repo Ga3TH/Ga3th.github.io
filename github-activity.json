@@ -1,13 +1,13 @@
 {
   "window_days": 14,
-  "total_commits": 62,
+  "total_commits": 35,
   "limited": false,
   "projects": [
     {
       "name": "Ga3TH/StackR",
       "url": "https://github.com/Ga3TH/StackR",
       "description": "",
-      "commits": 53,
+      "commits": 26,
       "latest_commit_at": "2026-12-02T15:21:46Z",
       "latest_commit_url": "https://github.com/Ga3TH/StackR/commit/ccb24800aa72011fbe210d6bc7ef3839e5acc40e",
       "limited": false
