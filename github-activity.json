@@ -1,13 +1,13 @@
 {
   "window_days": 14,
-  "total_commits": 100,
+  "total_commits": 62,
   "limited": false,
   "projects": [
     {
       "name": "Ga3TH/StackR",
       "url": "https://github.com/Ga3TH/StackR",
       "description": "",
-      "commits": 90,
+      "commits": 53,
       "latest_commit_at": "2026-12-02T15:21:46Z",
       "latest_commit_url": "https://github.com/Ga3TH/StackR/commit/ccb24800aa72011fbe210d6bc7ef3839e5acc40e",
       "limited": false
@@ -35,17 +35,8 @@
       "url": "https://github.com/Ga3TH/projet-Otelo",
       "description": "",
       "commits": 2,
-      "latest_commit_at": "2026-11-25T15:26:11Z",
-      "latest_commit_url": "https://github.com/Ga3TH/projet-Otelo/commit/5511e26328eef3643d161c97ee40380067e3abf2",
-      "limited": false
-    },
-    {
-      "name": "Ga3TH/projet-logwatch",
-      "url": "https://github.com/Ga3TH/projet-logwatch",
-      "description": "",
-      "commits": 1,
-      "latest_commit_at": "2026-11-25T13:26:04Z",
-      "latest_commit_url": "https://github.com/Ga3TH/projet-logwatch/commit/81ffb01ef85edde764f5b758beb1995bea9f2ac6",
+      "latest_commit_at": "2026-12-09T15:10:50Z",
+      "latest_commit_url": "https://github.com/Ga3TH/projet-Otelo/commit/522f2695438e4e2a3b7200c198f489edb190a141",
       "limited": false
     }
   ]
