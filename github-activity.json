@@ -1,17 +1,8 @@
 {
   "window_days": 14,
-  "total_commits": 10,
+  "total_commits": 9,
   "limited": false,
   "projects": [
-    {
-      "name": "Ga3TH/projet-finder",
-      "url": "https://github.com/Ga3TH/projet-finder",
-      "description": "",
-      "commits": 3,
-      "latest_commit_at": "2026-12-07T11:10:45Z",
-      "latest_commit_url": "https://github.com/Ga3TH/projet-finder/commit/09b39295730f395e6e441ff8b20ea794e8a26d2a",
-      "limited": false
-    },
     {
       "name": "Ga3TH/Ga3TH",
       "url": "https://github.com/Ga3TH/Ga3TH",
@@ -28,6 +19,15 @@
       "commits": 2,
       "latest_commit_at": "2026-12-09T15:10:50Z",
       "latest_commit_url": "https://github.com/Ga3TH/projet-Otelo/commit/522f2695438e4e2a3b7200c198f489edb190a141",
+      "limited": false
+    },
+    {
+      "name": "Ga3TH/projet-finder",
+      "url": "https://github.com/Ga3TH/projet-finder",
+      "description": "",
+      "commits": 2,
+      "latest_commit_at": "2026-12-07T11:10:45Z",
+      "latest_commit_url": "https://github.com/Ga3TH/projet-finder/commit/09b39295730f395e6e441ff8b20ea794e8a26d2a",
       "limited": false
     },
     {
