@@ -37,5 +37,5 @@
 @media print{.mini-filtres,.lien-projet{display:none}.mini-projets{break-before:page}.mini-projets .mini{display:flex!important;padding:7px 9px;break-inside:avoid}.mini-grille{gap:6px}.chiffres li{padding:8px 10px}.projet{break-inside:avoid}}
 /* Groupes de projets personnels : open source / privés */
 .groupe{margin:4px 0 9px;color:var(--secondaire);font-size:12px;letter-spacing:.4px}.bloc-prive{margin:18px 0 10px;padding:11px 14px;background:#a78bfa0f;border:1px dashed #a78bfa55;border-radius:10px}.bloc-prive .groupe{margin:0 0 4px;color:var(--texte)}.bloc-prive p{margin:0;color:var(--secondaire);font-size:11.5px}
-.perso-ace{border-top-color:#f472b6}.perso-velours{border-top-color:#a78bfa}.perso-coin{border-top-color:#34d399}
+.perso-ace{border-top-color:#f472b6}
 @media print{.bloc-prive{break-inside:avoid}}
