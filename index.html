@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CV de Gaéthan Prual, étudiant en BTS SIO SLAM à la recherche d'un stage de janvier à février.">
+  <meta name="description" content="CV de Gaéthan Prual, étudiant en BTS SIO SLAM à la recherche d'un stage de janvier à février. Projets web, API, logiciels C#, Python et 42 mini-projets personnels.">
   <title>Gaéthan Prual — CV &amp; Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
       <div class="identite">
         <div class="logo" aria-hidden="true">GP</div>
         <div>
-          <p class="sur-titre">DÉVELOPPEMENT WEB · API</p>
+          <p class="sur-titre">DÉVELOPPEMENT WEB · API · LOGICIEL</p>
           <h1>Gaéthan <span>Prual</span></h1>
           <p class="poste">Étudiant en BTS SIO · spécialité SLAM</p>
         </div>
@@ -75,8 +75,15 @@
 
     <section class="intro">
       <h2>Profil</h2>
-      <p>Étudiant en BTS Services informatiques aux organisations, spécialité SLAM, je m’intéresse à la conception d’applications web et d’API. Mes projets m’ont permis de travailler sur la gestion des données, l’authentification, la documentation technique et l’analyse de journaux serveur. Curieux et impliqué, j’apprécie de comprendre un besoin puis de contribuer à sa réalisation. Je recherche un stage de janvier à février pour mettre mes compétences en pratique au sein d’une équipe de développement.</p>
+      <p>Étudiant en BTS Services informatiques aux organisations, spécialité SLAM, je conçois des applications web, des API et des logiciels de bureau. En dehors des cours, je mène de nombreux projets personnels : un environnement de développement local pour Windows, une IA personnelle qui fonctionne entièrement en local, un outil de découpage vidéo automatique et <strong>42 mini-projets</strong> en JavaScript, PHP, C#, Python et Node.js. Curieux et autonome, j’aime comprendre un besoin puis le mener jusqu’à une application qui fonctionne. Je recherche un stage de janvier à février pour mettre mes compétences en pratique au sein d’une équipe de développement.</p>
     </section>
+
+    <ul class="chiffres" aria-label="En chiffres">
+      <li><strong>50+</strong><span>projets réalisés</span></li>
+      <li><strong>42</strong><span>mini-projets personnels</span></li>
+      <li><strong>7</strong><span>langages pratiqués</span></li>
+      <li><strong>1</strong><span>stage en entreprise</span></li>
+    </ul>
 
     <div class="colonnes">
       <div class="colonne-principale">
@@ -94,7 +101,69 @@
         </section>
 
         <section>
-          <h2>Projets de développement</h2>
+          <h2>Projets personnels</h2>
+          <h3 class="groupe">Open source</h3>
+          <article class="projet perso-stackr">
+            <div class="ligne-titre"><h3>StackR</h3><span class="type">OPEN SOURCE</span></div>
+            <p>Environnement de développement web local pour Windows, alternative à Laragon et XAMPP : Apache, PHP, MySQL, Node.js et Composer en un clic, sites <code>.test</code> en HTTPS automatiques et téléchargements vérifiés par empreinte SHA-256.</p>
+            <div class="tags"><span>C#</span><span>.NET 10</span><span>GitHub Actions</span><span>Sécurité</span></div>
+            <a class="lien-projet" href="https://github.com/Ga3TH/StackR" target="_blank" rel="noopener noreferrer">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <div class="bloc-prive">
+            <h3 class="groupe"><span aria-hidden="true">🔒</span> Projets privés</h3>
+            <p>Leur code n’est pas public : certains sont faits pour moi ou pour des proches, d’autres contiennent des réglages personnels. Chacun est résumé ci-dessous, et je peux les présenter et en faire la démonstration en entretien.</p>
+          </div>
+          <article class="projet perso-clip">
+            <div class="ligne-titre"><h3>GetClipped</h3><span class="type rose">PRIVÉ</span></div>
+            <p>Transforme une longue vidéo en clips verticaux sous-titrés, entièrement en local : téléchargement, transcription automatique, repérage des moments forts et recadrage. Moteur Python relié à un site Next.js.</p>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>Next.js</span><span>TypeScript</span><span>FFmpeg</span><span>Whisper</span></div>
+          </article>
+          <article class="projet perso-titan">
+            <div class="ligne-titre"><h3>TITAN AI</h3><span class="type violet">PRIVÉ</span></div>
+            <p>Assistant IA personnel 100 % local, sans aucune API payante : modèles servis par Ollama, API FastAPI, interface React et exécution de code isolée dans un bac à sable Windows (AppContainer), couverte par des tests.</p>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>Ollama</span><span>pytest</span></div>
+          </article>
+          <article class="projet perso-hub">
+            <div class="ligne-titre"><h3>Hub des 42 mini-projets</h3><span class="type vert">PRIVÉ</span></div>
+            <p>Application Windows qui lit le manifeste JSON de chaque mini-projet, les présente par langage et les lance en un clic (serveur PHP, Node.js, .NET ou navigateur). Voir la liste complète plus bas.</p>
+            <div class="tags"><span>C#</span><span>WinForms</span><span>JSON</span><span>Processus</span></div>
+            <a class="lien-projet" href="#mini-projets">Voir les 42 mini-projets <span aria-hidden="true">↓</span></a>
+          </article>
+          <article class="projet perso-coffre">
+            <div class="ligne-titre"><h3>Coffre Local</h3><span class="type orange">PRIVÉ</span></div>
+            <p>Gestionnaire de mots de passe de bureau hors ligne : entrées chiffrées sous un mot de passe maître, verrouillage automatique, presse-papiers effacé après 30 secondes, générateur et sauvegarde/restauration.</p>
+            <div class="tags"><span>Java</span><span>SQLite</span><span>Chiffrement</span></div>
+          </article>
+          <article class="projet perso-mt5">
+            <div class="ligne-titre"><h3>Bot de trading MT5</h3><span class="type jaune">PRIVÉ</span></div>
+            <p>Projet d’apprentissage du trading algorithmique : robot MQL5 multi-paires, réglé sur 2021-2024 puis validé une seule fois sur des années jamais vues, avec garde-fous de risque et compte démo uniquement.</p>
+            <div class="tags"><span>MQL5</span><span>Backtest</span><span>Analyse de données</span></div>
+          </article>
+          <article class="projet perso-roblox">
+            <div class="ligne-titre"><h3>Jeux Roblox</h3><span class="type">PRIVÉ</span></div>
+            <p><strong>LumaTide</strong>, jeu de surf et de pêche dans un lagon, et <strong>Abyss Gate Hunters</strong>, action-RPG : scripts serveur et client en Luau, sauvegarde des profils joueurs et code versionné avec Rojo.</p>
+            <div class="tags"><span>Luau</span><span>Rojo</span><span>Game design</span></div>
+          </article>
+          <article class="projet perso-ace">
+            <div class="ligne-titre"><h3>Ace High</h3><span class="type rose">PRIVÉ</span></div>
+            <p>Site de jeux de casino gratuit, avec une monnaie virtuelle et sans argent réel. Comptes, soldes et classements sont stockés en base, et tous les tirages sont faits par le serveur pour empêcher la triche.</p>
+            <div class="tags"><span>Node.js</span><span>PostgreSQL</span><span>Multijoueur</span></div>
+          </article>
+          <article class="projet perso-velours">
+            <div class="ligne-titre"><h3>Velours</h3><span class="type violet">PRIVÉ</span></div>
+            <p>Comparateur de prix beauté et mode avec alertes de baisse de prix, accompagné d’un salon de jeux en duel en temps réel (Morpion, Puissance 4…) avec classement Elo.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>WebSocket</span></div>
+          </article>
+          <article class="projet perso-coin">
+            <div class="ligne-titre"><h3>Notre coin</h3><span class="type vert">PRIVÉ</span></div>
+            <p>Application web installable sur téléphone pour deux personnes : agenda partagé, petits mots, notes et notifications.</p>
+            <div class="tags"><span>JavaScript</span><span>PWA</span><span>Notifications push</span></div>
+          </article>
+        </section>
+
+        <section>
+          <h2>Projets scolaires</h2>
           <article class="projet">
             <div class="ligne-titre"><h3>Atlantik</h3><span class="type">SCOLAIRE</span></div>
             <p>Conception d’une application de réservation de traversées maritimes. Le projet mobilise le développement web côté serveur et la gestion des données de réservation.</p>
@@ -104,13 +173,16 @@
             <div class="ligne-titre"><h3>Finder</h3><span class="type orange">SCOLAIRE</span></div>
             <p>Développement d’une API REST pour gérer hôtels, chambres et réservations. Le projet intègre l’authentification et une documentation Swagger pour rendre les endpoints plus faciles à explorer.</p>
             <div class="tags"><span>Node.js</span><span>Express</span><span>Prisma</span><span>MySQL</span></div>
+            <a class="lien-projet" href="https://github.com/Ga3TH/projet-finder" target="_blank" rel="noopener noreferrer">Voir le dépôt <span aria-hidden="true">↗</span></a>
           </article>
           <article class="projet">
             <div class="ligne-titre"><h3>LogWatch</h3><span class="type vert">SCOLAIRE</span></div>
             <p>Création d’un outil Python qui analyse des journaux Apache, repère des événements suspects et génère des rapports structurés au format JSON.</p>
             <div class="tags"><span>Python</span></div>
+            <a class="lien-projet" href="https://github.com/Ga3TH/projet-logwatch" target="_blank" rel="noopener noreferrer">Voir le dépôt <span aria-hidden="true">↗</span></a>
           </article>
         </section>
+      </div>
 
       <aside class="colonne-laterale">
         <section>
@@ -124,21 +196,80 @@
         </section>
         <section>
           <h2>Compétences</h2>
-          <h3 class="sous-titre">Langages &amp; web</h3>
-          <div class="tags colonne-tags"><span>PHP</span><span>JavaScript</span><span>Python</span><span>HTML / CSS</span></div>
+          <h3 class="sous-titre">Langages</h3>
+          <div class="tags colonne-tags"><span>PHP</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>C#</span><span>Java</span><span>SQL</span><span>HTML / CSS</span></div>
           <h3 class="sous-titre">Frameworks &amp; CMS</h3>
-          <div class="tags colonne-tags"><span>Node.js / Express</span><span>CodeIgniter 4</span><span>WordPress</span><span>WooCommerce</span></div>
+          <div class="tags colonne-tags"><span>Node.js / Express</span><span>CodeIgniter 4</span><span>ASP.NET Core</span><span>WinForms / WPF</span><span>React / Next.js</span><span>FastAPI</span><span>WordPress</span><span>WooCommerce</span></div>
           <h3 class="sous-titre">Données &amp; outils</h3>
-          <div class="tags colonne-tags"><span>MySQL</span><span>Prisma</span><span>Git</span></div>
-          <h3 class="sous-titre">API &amp; documentation</h3>
-          <div class="tags colonne-tags"><span>API REST</span><span>Swagger / OpenAPI</span></div>
+          <div class="tags colonne-tags"><span>MySQL</span><span>SQLite</span><span>Prisma</span><span>PDO</span><span>Git</span><span>GitHub Actions</span></div>
+          <h3 class="sous-titre">API &amp; architecture</h3>
+          <div class="tags colonne-tags"><span>API REST</span><span>Swagger / OpenAPI</span><span>MVC / MVVM</span><span>Design patterns</span><span>Server-Sent Events</span></div>
         </section>
         <section class="atouts">
           <h2>Domaines de pratique</h2>
-          <p>Applications web<br>Conception d’API<br>Gestion des données<br>Analyse de journaux<br>Travail en équipe</p>
+          <p>Applications web<br>Conception d’API<br>Logiciels de bureau<br>Gestion des données<br>Sécurité &amp; analyse de journaux<br>IA locale<br>Travail en équipe</p>
         </section>
       </aside>
     </div>
+
+    <section class="mini-projets" id="mini-projets" aria-labelledby="mini-titre">
+      <h2 id="mini-titre">42 mini-projets personnels</h2>
+      <p class="mini-intro">Réalisés en autonomie pour pratiquer chaque notion du BTS SIO SLAM. Ils sont tous regroupés dans un hub Windows qui les liste et les lance en un clic.</p>
+      <fieldset class="mini-filtres">
+        <legend class="masque">Filtrer les mini-projets par langage</legend>
+        <input type="radio" name="mini-filtre" id="mini-tous" checked><label for="mini-tous">Tous <span>42</span></label>
+        <input type="radio" name="mini-filtre" id="mini-web"><label for="mini-web">Web <span>13</span></label>
+        <input type="radio" name="mini-filtre" id="mini-php"><label for="mini-php">PHP <span>9</span></label>
+        <input type="radio" name="mini-filtre" id="mini-cs"><label for="mini-cs">C# <span>9</span></label>
+        <input type="radio" name="mini-filtre" id="mini-py"><label for="mini-py">Python <span>6</span></label>
+        <input type="radio" name="mini-filtre" id="mini-node"><label for="mini-node">Node.js <span>5</span></label>
+      </fieldset>
+      <ul class="mini-grille">
+        <li class="mini" data-cat="web"><h3>Agenda</h3><p>Agenda mensuel, événements colorés et jours fériés français calculés (Pâques, Pentecôte…).</p><div class="tags"><span>JavaScript</span><span>localStorage</span></div></li>
+        <li class="mini" data-cat="web"><h3>Calculateur IPv4</h3><p>Réseau, diffusion, plage d’hôtes, conversions binaires et découpage en sous-réseaux VLSM.</p><div class="tags"><span>JavaScript</span><span>Réseau</span></div></li>
+        <li class="mini" data-cat="web"><h3>Chiffrement pédagogique</h3><p>César avec attaque par force brute, Vigenère, empreintes SHA et chiffrement AES-GCM.</p><div class="tags"><span>Web Crypto</span><span>Sécurité</span></div></li>
+        <li class="mini" data-cat="web"><h3>Convertisseur de données</h3><p>Conversion JSON ⇄ CSV et génération de requêtes SQL INSERT, avec détection des types.</p><div class="tags"><span>JavaScript</span><span>SQL</span></div></li>
+        <li class="mini" data-cat="web"><h3>Tableau de bord des ventes</h3><p>Indicateurs clés, graphiques SVG dessinés à la main avec infobulles, filtres et tableau triable.</p><div class="tags"><span>JavaScript</span><span>SVG</span></div></li>
+        <li class="mini" data-cat="web"><h3>Éditeur Markdown</h3><p>Aperçu en direct, parseur écrit à la main et protégé contre le XSS, export .md et .html.</p><div class="tags"><span>JavaScript</span><span>Sécurité</span></div></li>
+        <li class="mini" data-cat="web"><h3>Générateur de mots de passe</h3><p>Aléa cryptographique, calcul d’entropie et conseils issus des recommandations CNIL et ANSSI.</p><div class="tags"><span>Web Crypto</span><span>Sécurité</span></div></li>
+        <li class="mini" data-cat="web"><h3>Jeu de mémoire</h3><p>Cartes qui se retournent en 3D, trois tailles de grille, chronomètre et meilleurs scores.</p><div class="tags"><span>CSS 3D</span><span>JavaScript</span></div></li>
+        <li class="mini" data-cat="web"><h3>Kanban des tâches</h3><p>Tâches glissées-déposées entre trois colonnes et conservées au rechargement de la page.</p><div class="tags"><span>Drag and Drop</span><span>localStorage</span></div></li>
+        <li class="mini" data-cat="web"><h3>Pomodoro</h3><p>Anneau de progression animé, son généré par Web Audio, tâches liées aux sessions.</p><div class="tags"><span>SVG</span><span>Web Audio</span></div></li>
+        <li class="mini" data-cat="web"><h3>Quiz de révision BTS SIO</h3><p>60 QCM sur le réseau, le SQL, la POO, la cybersécurité et le RGPD, avec correction commentée.</p><div class="tags"><span>JavaScript</span><span>localStorage</span></div></li>
+        <li class="mini" data-cat="web"><h3>Testeur de regex</h3><p>Correspondances surlignées, groupes capturés, remplacement et aide-mémoire de motifs courants.</p><div class="tags"><span>JavaScript</span><span>RegExp</span></div></li>
+        <li class="mini" data-cat="web"><h3>Visualiseur de tris</h3><p>Cinq algorithmes de tri animés, compteurs de comparaisons et pseudo-code suivi ligne par ligne.</p><div class="tags"><span>JavaScript</span><span>Algorithmique</span></div></li>
+        <li class="mini" data-cat="php"><h3>Annuaire d’entreprise</h3><p>Recherche multicritère, tri, pagination, fiches détaillées et import/export CSV.</p><div class="tags"><span>PHP 8</span><span>PDO</span><span>SQLite</span></div></li>
+        <li class="mini" data-cat="php"><h3>API REST PHP</h3><p>Produits et clients, jeton Bearer, pagination, filtres, CORS et page de test intégrée.</p><div class="tags"><span>PHP 8</span><span>REST</span><span>JSON</span></div></li>
+        <li class="mini" data-cat="php"><h3>Blog MVC</h3><p>Routeur, contrôleurs, repositories, rôles et autoload PSR-4 écrits à la main.</p><div class="tags"><span>PHP 8</span><span>MVC</span><span>PSR-4</span></div></li>
+        <li class="mini" data-cat="php"><h3>Gestion de stock</h3><p>Authentification, catégories, mouvements de stock, alertes de seuil et export CSV.</p><div class="tags"><span>PHP 8</span><span>MVC</span><span>SQLite</span></div></li>
+        <li class="mini" data-cat="php"><h3>Livre d’or</h3><p>Notes en étoiles, pagination, anti-spam et espace d’administration pour la modération.</p><div class="tags"><span>PHP 8</span><span>PDO</span></div></li>
+        <li class="mini" data-cat="php"><h3>Raccourcisseur d’URL</h3><p>Codes courts uniques, redirection 302, compteur de clics et page de statistiques.</p><div class="tags"><span>PHP 8</span><span>SQLite</span></div></li>
+        <li class="mini" data-cat="php"><h3>Réservation de salles</h3><p>Contrôle des chevauchements en SQL, planning hebdomadaire et gestion des salles.</p><div class="tags"><span>PHP 8</span><span>SQL</span></div></li>
+        <li class="mini" data-cat="php"><h3>Sondages</h3><p>Date de clôture, vote unique (cookie et IP hachée) et résultats en pourcentages.</p><div class="tags"><span>PHP 8</span><span>JavaScript</span></div></li>
+        <li class="mini" data-cat="php"><h3>SQL Playground</h3><p>Requêtes en lecture seule sur une base de démonstration et 20 exercices corrigés automatiquement.</p><div class="tags"><span>PHP 8</span><span>SQL</span></div></li>
+        <li class="mini" data-cat="cs"><h3>API minimale ASP.NET Core</h3><p>API REST de tâches : DTO, validation, injection de dépendances et groupes de routes.</p><div class="tags"><span>ASP.NET Core</span><span>REST</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Gestion bancaire</h3><p>Comptes courants et épargne, virements, relevés et tests unitaires maison.</p><div class="tags"><span>C#</span><span>POO</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Médiathèque</h3><p>Livres, DVD, adhérents, emprunts avec retards et statistiques calculées avec LINQ.</p><div class="tags"><span>C#</span><span>LINQ</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Calculatrice WinForms</h3><p>Mémoire, historique, raccourcis clavier et mode programmeur DEC/BIN/HEX/OCT.</p><div class="tags"><span>C#</span><span>WinForms</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Carnet de contacts</h3><p>MVVM écrit à la main : commandes, binding, recherche filtrée, validation et sauvegarde.</p><div class="tags"><span>WPF</span><span>MVVM</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Design patterns</h3><p>Démonstrations de Singleton, Factory, Strategy, Observer, Decorator, Repository et Adapter.</p><div class="tags"><span>C#</span><span>Patterns</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Gestion des notes</h3><p>Saisie en grille, moyennes pondérées, classement, mentions et export CSV.</p><div class="tags"><span>WinForms</span><span>DataGridView</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Pendu informatique</h3><p>Dessin ASCII, indices, trois niveaux de difficulté et meilleurs scores sauvegardés.</p><div class="tags"><span>C#</span><span>Console</span></div></li>
+        <li class="mini" data-cat="cs"><h3>Snake</h3><p>Accélération progressive, pause et scores, avec une logique de jeu séparée du rendu.</p><div class="tags"><span>WinForms</span><span>GDI+</span></div></li>
+        <li class="mini" data-cat="py"><h3>Analyseur de logs</h3><p>Journaux Apache et Nginx analysés par regex, IP suspectes détectées, rapport HTML.</p><div class="tags"><span>Python</span><span>Regex</span></div></li>
+        <li class="mini" data-cat="py"><h3>Budget personnel</h3><p>Revenus et dépenses par catégorie dans SQLite, bilan mensuel et export CSV.</p><div class="tags"><span>Python</span><span>SQLite</span></div></li>
+        <li class="mini" data-cat="py"><h3>Casse-briques</h3><p>Rebonds selon le point d’impact, bonus, trois niveaux et meilleur score sauvegardé.</p><div class="tags"><span>Python</span><span>tkinter</span></div></li>
+        <li class="mini" data-cat="py"><h3>Démineur</h3><p>Trois niveaux, révélation en cascade, drapeaux, chronomètre et meilleurs temps.</p><div class="tags"><span>Python</span><span>tkinter</span></div></li>
+        <li class="mini" data-cat="py"><h3>Détecteur de doublons</h3><p>Fichiers comparés par taille puis par empreinte SHA-256, dans une interface non bloquante.</p><div class="tags"><span>Python</span><span>Threading</span></div></li>
+        <li class="mini" data-cat="py"><h3>Scanner de ports</h3><p>Audit TCP multithread limité au réseau local, identification des services et export CSV.</p><div class="tags"><span>Python</span><span>Sockets</span></div></li>
+        <li class="mini" data-cat="node"><h3>API REST de notes</h3><p>API écrite avec le seul module node:http, persistance JSON et page qui la consomme.</p><div class="tags"><span>Node.js</span><span>REST</span></div></li>
+        <li class="mini" data-cat="node"><h3>Chat temps réel</h3><p>Salons, liste des connectés et historique diffusés par Server-Sent Events, sans bibliothèque.</p><div class="tags"><span>Node.js</span><span>SSE</span></div></li>
+        <li class="mini" data-cat="node"><h3>Générateur de CV</h3><p>Formulaire avec aperçu en direct, trois mises en page, impression PDF et sauvegarde.</p><div class="tags"><span>Node.js</span><span>API REST</span></div></li>
+        <li class="mini" data-cat="node"><h3>Générateur de site statique</h3><p>Pages Markdown converties en site HTML grâce à un parseur maison et un gabarit.</p><div class="tags"><span>Node.js</span><span>Markdown</span></div></li>
+        <li class="mini" data-cat="node"><h3>Surveillance de sites</h3><p>Disponibilité et temps de réponse contrôlés chaque minute, tableau de bord en direct.</p><div class="tags"><span>Node.js</span><span>SSE</span></div></li>
+      </ul>
+    </section>
+
     <footer><span>Gaéthan Prual</span><span>Portfolio · GitHub : Ga3TH</span></footer>
     </main>
 
