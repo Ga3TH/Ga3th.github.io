@@ -1,53 +1,59 @@
 {
-  "updated_at": "2026-12-17T13:06:54.099234+00:00",
+  "updated_at": "2026-12-18T12:47:16.953195+00:00",
   "items": [
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "url": "https://arxiv.org/abs/2612.25282",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "url": "https://arxiv.org/abs/2612.27533",
+      "published_at": "2026-12-18T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "published_at": "2026-12-17T05:00:00+00:00"
+      "title": "acumen: optimizing package-specific agentic skills",
+      "url": "https://arxiv.org/abs/2612.27552",
+      "published_at": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00+00:00"
     },
     {
       "source": "OpenAI",
@@ -120,12 +126,6 @@
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published_at": "2026-12-14T20:00:00+00:00"
     },
     {
       "source": "Google DeepMind",
