@@ -1,65 +1,107 @@
 {
-  "updated_at": "2026-12-18T12:47:16.953195+00:00",
+  "updated_at": "2026-12-25T13:48:30.829896+00:00",
   "items": [
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "url": "https://arxiv.org/abs/2612.27533",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "arXiv · Intelligence artificielle",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "published_at": "2026-12-18T05:00:00+00:00"
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.39857",
+      "published_at": "2026-12-25T05:00:00+00:00"
     },
     {
       "source": "OpenAI",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published_at": "2026-12-17T17:00:00+00:00"
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00"
     },
     {
       "source": "OpenAI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_at": "2026-12-17T00:00:00+00:00"
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published_at": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published_at": "2026-12-22T14:02:46+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00+00:00"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00+00:00"
     },
     {
       "source": "Google DeepMind",
@@ -74,34 +116,10 @@
       "published_at": "2026-12-16T16:00:35+00:00"
     },
     {
-      "source": "OpenAI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_at": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published_at": "2026-12-16T00:00:00+00:00"
-    },
-    {
       "source": "Google DeepMind",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "published_at": "2026-12-15T18:01:30+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published_at": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00+00:00"
     },
     {
       "source": "Google DeepMind",
@@ -116,18 +134,6 @@
       "published_at": "2026-12-15T09:55:26+00:00"
     },
     {
-      "source": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_at": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "source": "OpenAI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_at": "2026-12-15T06:00:00+00:00"
-    },
-    {
       "source": "Google DeepMind",
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -138,12 +144,6 @@
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "published_at": "2026-12-10T17:06:40+00:00"
-    },
-    {
-      "source": "Google DeepMind",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published_at": "2026-12-10T13:59:25+00:00"
     },
     {
       "source": "Anthropic · Google Actualités",
